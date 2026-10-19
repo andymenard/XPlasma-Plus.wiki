@@ -1,6 +1,6 @@
 # Customize your desktop
 
-Open **XPlasma Plus Properties** from Start; searching for “XPlasma” can help find the entry. Make changes, then click **Apply** to apply them without closing Properties, or **OK** to apply and close.
+Open **XPlasma Plus Properties** from Start; searching for “XPlasma” can help find the entry. You can also right click on the desktop and select it from the context menu. Make changes, then click **Apply** to apply them without closing Properties, or **OK** to apply and close.
 
 ## Choose a theme
 
